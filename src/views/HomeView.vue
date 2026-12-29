@@ -1,10 +1,12 @@
 <script setup>
 import Discord from '@/components/Discord.vue'
+import Snow from '@/components/Snow.vue'
 </script>
 
 <template>
   <div class="homepage">
   <div class="new-year-image"></div>
+    <Snow />
     <!-- <h1>Homepage</h1>
     <h2>TODO:</h2>
     <ul>
