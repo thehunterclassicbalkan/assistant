@@ -1,0 +1,1 @@
+Ovdje ubaci slike predmeta i misija. Imena fajlova moraju ostati ista kao u preuzmi-slike.bat.
